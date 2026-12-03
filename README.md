@@ -1,44 +1,35 @@
-**Computer Science Student | Software Engineering | Blockchain & Systems**
+**Computer Science Student | Data Analytics & Artificial Intelligence**
 
-I'm a computer science student who enjoys exploring how software works — from building applications and experimenting with machine learning to understanding the mechanisms behind blockchain systems.
+I'm a computer science student focused on turning raw, complex datasets into actionable business insights and predictive machine learning models. 
 
-I learn by building, experimenting, and breaking down technical concepts into working implementations. I'm interested in going beyond surface-level usage to understand the logic, trade-offs, and engineering decisions behind the systems I work with.
+I learn by building, experimenting, and breaking down technical concepts into working implementations. Rather than stopping at surface-level metrics or black-box predictions, I focus on data quality, statistical reasoning, and the engineering trade-offs behind analytical pipelines and AI models.
 
 ## What I'm Exploring
 
-- **Software Engineering** — Building applications and connecting frontend interfaces with backend logic.
-- **Blockchain & Smart Contracts** — Exploring Solidity, Ethereum development, and decentralized applications.
-- **Systems & Protocols** — Understanding how consensus mechanisms and distributed systems work under the hood.
-- **Machine Learning** — Experimenting with classification algorithms and practical ML implementations.
+- **Data Analytics & Business Intelligence** — Cleaning operational data, writing analytical SQL queries, and translating findings into clear business recommendations.
+- **Machine Learning & Predictive Modeling** — Building, evaluating, and tuning classification and regression models for real-world problem solving.
+- **Data Engineering & Pipelines** — Structuring raw datasets into clean, query-ready schemas using Python and modern SQL engines.
+- **Computer Vision & Applied AI** — Experimenting with feature extraction and supervised learning architectures.
 
 ## Technologies I've Worked With
 
-- **Languages:** C++, Python, Solidity, JavaScript, TypeScript, PHP
-- **Blockchain:** Foundry, Ethereum smart contracts
-- **Web Development:** React, Next.js, Tailwind CSS, Wagmi, Viem
-- **Machine Learning:** Scikit-learn, Random Forest, Support Vector Machines (SVM)
+- **Data & Analytics:** SQL (DuckDB, PostgreSQL), Python (Pandas, NumPy, Matplotlib, Seaborn)
+- **AI & Machine Learning:** Scikit-learn, Random Forest, Support Vector Machines (SVM), Feature Engineering, Model Evaluation
+- **Languages & Tools:** Python, SQL, C++, Git, Jupyter Notebook
 
-## Projects
+## Featured Projects
 
-### [Ethereum Consensus Mechanism](https://github.com/Ardyanyulian/consensus-mechanism-eth)
-A lightweight C++17 implementation exploring Ethereum's Proof-of-Stake consensus mechanism, including Gasper, LMD-GHOST, and Casper FFG.
+### [Supply Chain Optimization & Delivery Risk Analysis](https://github.com/Ardyanyulian/Optimization_Supply_Chain)
+An end-to-end data analytics case study examining 180,000+ global supply chain transactions using Python and SQL (DuckDB). Identified critical SLA bottlenecks (100% delay rate on First Class shipments), pinpointed regional profit risks, and uncovered payment fraud patterns to formulate actionable operational recommendations.
 
-### [TodoList DApp](https://github.com/Ardyanyulian/TodoList-Dapp-Solidity)
-A full-stack decentralized application combining Solidity smart contracts, Foundry, and a Next.js frontend, with wallet integration and transaction handling.
-
-[Live Demo](https://todo-list-dapp-solidity.vercel.app/)
-
-### [Horse Detection](https://github.com/Ardyanyulian/Horse_Detection)
-A machine learning experiment exploring horse and human classification using Random Forest and Support Vector Machine algorithms.
-
-### [Website Book Store](https://github.com/Ardyanyulian/Website-Book-Store)
-An educational online bookstore project exploring web application development with native PHP.
+### [Horse Detection (Image Classification)](https://github.com/Ardyanyulian/Horse_Detection)
+A supervised machine learning project exploring image classification between horses and humans. Implemented feature extraction and compared classification performance across Random Forest and Support Vector Machine (SVM) models.
 
 ## My Approach
 
-I'm interested in projects that make me think, challenge my assumptions, and help me understand something more deeply.
+I'm interested in analytical problems that require structured thinking, challenge assumptions, and connect technical execution with measurable impact. 
 
-Rather than limiting myself to a single technology, I'm continuing to explore different areas of computer science while improving my ability to turn concepts into practical implementations.
+By combining a strong computer science foundation with practical data analysis and machine learning workflows, I aim to build reliable, data-driven solutions.
 
 ## Connect With Me
 
@@ -47,4 +38,4 @@ Rather than limiting myself to a single technology, I'm continuing to explore di
 
 ---
 
-*Build it. Test it. Understand it.*
+*Analyze it. Model it. Understand it.*
